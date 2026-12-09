@@ -66,3 +66,7 @@ humidity setpoints, setpoint limits) are not written.
 `src/venstar/http.js` is adapted from LM1LC3N7/gladys-alfen, `src/venstar/digest.js`
 from LM1LC3N7/gladys-slide, `test/helpers/selfSigned.js` from
 LM1LC3N7/gladys-huum (same author, Apache-2.0).
+
+## Trademarks
+
+Venstar and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with Venstar, nor endorsed or sponsored by it.

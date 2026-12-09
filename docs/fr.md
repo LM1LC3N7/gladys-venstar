@@ -6,7 +6,8 @@ réseau. Pas de cloud, pas de compte.
 
 **Jamais testé avec un vrai appareil** : elle suit la documentation publique
 de l'API et la bibliothèque venstarcolortouch (utilisée par Home Assistant).
-Sans lien avec Venstar.
+
+Venstar et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Venstar ni approuvée par Venstar.
 
 ## Ce que vous obtenez
 

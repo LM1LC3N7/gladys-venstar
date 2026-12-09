@@ -5,8 +5,9 @@ thermostats, through the documented local API of the thermostat, on your own
 network. No cloud, no account.
 
 **Never tested with a real device**: it follows the public API documentation
-and the venstarcolortouch library (used by Home Assistant). Not affiliated
-with Venstar.
+and the venstarcolortouch library (used by Home Assistant).
+
+Venstar and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with Venstar, nor endorsed or sponsored by it.
 
 ## What you get
 

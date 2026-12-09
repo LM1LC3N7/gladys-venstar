@@ -7,7 +7,9 @@ mode, fan, operating state and alerts, over the documented local API of the
 thermostat (HTTP, or HTTPS with Digest authentication and a pinned
 certificate). No cloud. Commands are off by default.
 
-Never tested with a real device. Not affiliated with Venstar.
+Never tested with a real device.
+
+Venstar and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with Venstar, nor endorsed or sponsored by it.
 
 - User guide: [English](docs/en.md), [français](docs/fr.md)
 - Logic ported from

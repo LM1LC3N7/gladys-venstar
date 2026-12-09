@@ -124,6 +124,7 @@
   exactly in memory and in `/data` at most once a minute (before the read);
   a container restart waits at least a minute after it. Failures back off
   1, 2, 5, 10 min (never under the interval).
+- Official logo (rule of Louis 2026-12-05): none. https://www.venstar.com shows no Venstar logo image in the page served (header text only; every other path returns the same page), no brand guidelines or press kit. Footer: "All product and company names and logos are trademarks or registered trademarks of their respective holders"; no legal entity named, so the notice says "their respective owner".
 
 ## Next
 
